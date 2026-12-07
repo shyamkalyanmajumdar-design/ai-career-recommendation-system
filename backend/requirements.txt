@@ -1,0 +1,14 @@
+
+
+fastapi
+uvicorn
+sqlalchemy
+bcrypt
+python-jose[cryptography]
+python-multipart
+email-validator
+pymysql
+python-dotenv
+numpy
+pandas
+scikit-learn

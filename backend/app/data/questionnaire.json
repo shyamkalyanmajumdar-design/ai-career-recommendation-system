@@ -1,0 +1,204 @@
+
+{
+  "questionnaire_title": "AI-Based Career Interest Assessment",
+  "version": "1.0",
+  "total_questions": 36,
+  "total_categories": 6,
+  "response_scale": {
+    "1": "Strongly Disagree",
+    "2": "Disagree",
+    "3": "Neutral",
+    "4": "Agree",
+    "5": "Strongly Agree"
+  },
+  "categories": [
+    "Analytical",
+    "Creative",
+    "Leadership",
+    "Communication",
+    "Empathetic",
+    "Entrepreneurial"
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "Analytical",
+      "question_text": "Do you enjoy solving logical and mathematical problems?"
+    },
+    {
+      "id": "Q02",
+      "category": "Analytical",
+      "question_text": "Do you enjoy identifying patterns and trends in data?"
+    },
+    {
+      "id": "Q03",
+      "category": "Analytical",
+      "question_text": "Do you prefer making decisions based on facts and evidence?"
+    },
+    {
+      "id": "Q04",
+      "category": "Analytical",
+      "question_text": "Do you enjoy investigating problems to find their root causes?"
+    },
+    {
+      "id": "Q05",
+      "category": "Analytical",
+      "question_text": "Do you like working with numbers, statistics, and calculations?"
+    },
+    {
+      "id": "Q06",
+      "category": "Analytical",
+      "question_text": "Do you enjoy comparing different solutions to find the most effective one?"
+    },
+    {
+      "id": "Q07",
+      "category": "Creative",
+      "question_text": "Do you enjoy creating original ideas or concepts?"
+    },
+    {
+      "id": "Q08",
+      "category": "Creative",
+      "question_text": "Do you like designing visual content, layouts, or graphics?"
+    },
+    {
+      "id": "Q09",
+      "category": "Creative",
+      "question_text": "Do you enjoy finding unconventional solutions to problems?"
+    },
+    {
+      "id": "Q10",
+      "category": "Creative",
+      "question_text": "Do you prefer tasks that allow you to express your creativity?"
+    },
+    {
+      "id": "Q11",
+      "category": "Creative",
+      "question_text": "Do you enjoy developing new products, designs, or experiences?"
+    },
+    {
+      "id": "Q12",
+      "category": "Creative",
+      "question_text": "Do you like experimenting with different approaches to complete a task?"
+    },
+    {
+      "id": "Q13",
+      "category": "Leadership",
+      "question_text": "Do you enjoy taking responsibility for group projects?"
+    },
+    {
+      "id": "Q14",
+      "category": "Leadership",
+      "question_text": "Are you comfortable making important decisions for a team?"
+    },
+    {
+      "id": "Q15",
+      "category": "Leadership",
+      "question_text": "Do you enjoy organizing tasks and coordinating people?"
+    },
+    {
+      "id": "Q16",
+      "category": "Leadership",
+      "question_text": "Do you like motivating others to achieve common goals?"
+    },
+    {
+      "id": "Q17",
+      "category": "Leadership",
+      "question_text": "Are you comfortable handling challenges when working with a team?"
+    },
+    {
+      "id": "Q18",
+      "category": "Leadership",
+      "question_text": "Do you enjoy planning activities and managing projects?"
+    },
+    {
+      "id": "Q19",
+      "category": "Communication",
+      "question_text": "Do you enjoy explaining complex topics in simple language?"
+    },
+    {
+      "id": "Q20",
+      "category": "Communication",
+      "question_text": "Are you comfortable speaking in front of an audience?"
+    },
+    {
+      "id": "Q21",
+      "category": "Communication",
+      "question_text": "Do you enjoy writing articles, reports, or other content?"
+    },
+    {
+      "id": "Q22",
+      "category": "Communication",
+      "question_text": "Do you like convincing others through logical arguments?"
+    },
+    {
+      "id": "Q23",
+      "category": "Communication",
+      "question_text": "Do you enjoy discussing ideas and exchanging opinions?"
+    },
+    {
+      "id": "Q24",
+      "category": "Communication",
+      "question_text": "Are you comfortable communicating with people from different backgrounds?"
+    },
+    {
+      "id": "Q25",
+      "category": "Empathetic",
+      "question_text": "Do you enjoy helping people overcome their difficulties?"
+    },
+    {
+      "id": "Q26",
+      "category": "Empathetic",
+      "question_text": "Do you make an effort to understand other people's feelings?"
+    },
+    {
+      "id": "Q27",
+      "category": "Empathetic",
+      "question_text": "Do you enjoy guiding others when they need advice?"
+    },
+    {
+      "id": "Q28",
+      "category": "Empathetic",
+      "question_text": "Are you comfortable listening patiently to someone's problems?"
+    },
+    {
+      "id": "Q29",
+      "category": "Empathetic",
+      "question_text": "Do you find satisfaction in contributing to the well-being of others?"
+    },
+    {
+      "id": "Q30",
+      "category": "Empathetic",
+      "question_text": "Do you enjoy working in roles that involve supporting people?"
+    },
+    {
+      "id": "Q31",
+      "category": "Entrepreneurial",
+      "question_text": "Do you enjoy developing business ideas?"
+    },
+    {
+      "id": "Q32",
+      "category": "Entrepreneurial",
+      "question_text": "Do you like identifying opportunities in the market?"
+    },
+    {
+      "id": "Q33",
+      "category": "Entrepreneurial",
+      "question_text": "Are you comfortable taking calculated risks to achieve a goal?"
+    },
+    {
+      "id": "Q34",
+      "category": "Entrepreneurial",
+      "question_text": "Do you enjoy planning how to turn an idea into a business?"
+    },
+    {
+      "id": "Q35",
+      "category": "Entrepreneurial",
+      "question_text": "Do you like finding ways to improve existing products or services?"
+    },
+    {
+      "id": "Q36",
+      "category": "Entrepreneurial",
+      "question_text": "Are you interested in independently starting and managing a project or venture?"
+    }
+  ]
+}
